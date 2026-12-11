@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Language Translator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Inter:wght@400;500;600&family=Noto+Sans+Telugu:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>Say it in any language.</h1>
+      <p>Type or speak. Pick a language. Watch it transform.</p>
+    </header>
+
+    <section class="langs">
+      <select id="from" aria-label="Translate from"></select>
+      <button id="swap" title="Swap languages" aria-label="Swap languages">⇄</button>
+      <select id="to" aria-label="Translate to"></select>
+    </section>
+
+    <section class="panels" id="panels">
+      <div class="panel">
+        <textarea id="input" maxlength="500" placeholder="Type something..."></textarea>
+        <div class="tools">
+          <button id="mic" title="Speak" aria-label="Voice input">🎤</button>
+          <button id="speakIn" title="Listen" aria-label="Listen to input">🔊</button>
+          <span id="count">0 / 500</span>
+        </div>
+      </div>
+      <div class="panel out">
+        <div class="sweep"></div>
+        <textarea id="output" readonly placeholder="Translation appears here"></textarea>
+        <div class="tools">
+          <button id="speakOut" title="Listen" aria-label="Listen to translation">🔊</button>
+          <button id="copy" title="Copy" aria-label="Copy translation">📋</button>
+        </div>
+      </div>
+    </section>
+
+    <button id="translate" class="primary">Translate</button>
+    <p id="status" role="status"></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
